@@ -1,0 +1,31 @@
+{
+  "name": "eicchecker-js-client",
+  "version": "1.0.0",
+  "description": "A lightweight JavaScript client for validating EIC-X Codes (Energy Identification Codes) used by Swiss energy utilities",
+  "main": "index.js",
+  "type": "module",
+  "keywords": [
+    "eic",
+    "eic-x",
+    "eic-code",
+    "swissgrid",
+    "switzerland",
+    "energy",
+    "validator",
+    "api-client"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jfe-cloud/eicchecker-js-client.git"
+  },
+  "homepage": "https://eicchecker.ch",
+  "bugs": {
+    "url": "https://github.com/jfe-cloud/eicchecker-js-client/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
