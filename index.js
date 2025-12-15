@@ -1,5 +1,5 @@
 export async function validateEIC(code, apiKey) {
-  const resp = await fetch("https://api.eicchecker.ch/v1/validate", {
+  const resp = await fetch("https://eicchecker.ch/api/v1/validate", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
